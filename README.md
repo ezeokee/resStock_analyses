@@ -7,7 +7,7 @@ Libraries:
 
 Data Source:
 - ResStock datasets: up00-mi-single-family_detached.csv, up00-mi-single-family_attached.csv, up00-mi-multi-family_with_5plus_units.csv, up00-mi-multi-family_with_2_-_4_units.csv, and up00-mi-mobile_home.csv.
-- https://data.openei.org/s3_viewer?bucket=oedi-data-lake&prefix=nrel-pds-building-stock%2Fend-use-load-profiles-for-us-building-stock%2F2025%2Fresstock_amy2018_release_1%2Ftimeseries_aggregates%2Fby_state%2Fupgrade%3D0%2Fstate%3DMI%2F&limit=50
+- Direct link: https://data.openei.org/s3_viewer?bucket=oedi-data-lake&prefix=nrel-pds-building-stock%2Fend-use-load-profiles-for-us-building-stock%2F2025%2Fresstock_amy2018_release_1%2Ftimeseries_aggregates%2Fby_state%2Fupgrade%3D0%2Fstate%3DMI%2F&limit=50
 
 <img width="640" height="480" alt="single family detached home appliances" src="https://github.com/user-attachments/assets/6602bca1-56ac-464a-bd6a-4a6a40acebfb" />
 <img width="640" height="480" alt="single family attached home appliances" src="https://github.com/user-attachments/assets/aadb497f-c3d3-4f23-acfb-a29fd73b5667" />
