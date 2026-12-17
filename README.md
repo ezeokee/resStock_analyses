@@ -7,7 +7,7 @@ Libraries:
 
 Data Source:
 - ResStock dataset: up00-mi-single-family_detached.csv
-- https://data.openei.org/s3_viewer?bucket=oedi-data-lake&prefix=nrel-pds-building-stock%2Fend-use-load-profiles-for-us-building-stock%2F2025%2Fresstock_amy2018_release_1%2Ftimeseries_aggregates%2Fby_state%2Fupgrade%3D0%2Fstate%3DMI%2F&limit=50
+- Direct link: https://data.openei.org/s3_viewer?bucket=oedi-data-lake&prefix=nrel-pds-building-stock%2Fend-use-load-profiles-for-us-building-stock%2F2025%2Fresstock_amy2018_release_1%2Ftimeseries_aggregates%2Fby_state%2Fupgrade%3D0%2Fstate%3DMI%2F&limit=50
 
 <img width="640" height="480" alt="average energy consumption by month" src="https://github.com/user-attachments/assets/0388f858-6b78-44e2-b330-da737b7b3a15" />
 
