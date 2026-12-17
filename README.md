@@ -8,7 +8,9 @@ Libraries:
 Data Source:
 - ResStock dataset: up00-mi-single-family_detached.csv
 
+<img width="640" height="480" alt="average energy consumption by month" src="https://github.com/user-attachments/assets/0388f858-6b78-44e2-b330-da737b7b3a15" />
 
+<img width="640" height="480" alt="average energy consumption by hour" src="https://github.com/user-attachments/assets/9f259ab2-3afd-4fda-a46e-949c1aca55ae" />
 
 
 Key Findings:
