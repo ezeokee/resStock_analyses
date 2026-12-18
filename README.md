@@ -33,3 +33,26 @@ adjusted before running it on another computer.
 
 Prepared by Koryn Parmenter with AI assistance. Documentation and
 reproducibility review are ongoing.
+
+### Data Sources and Selections
+
+- **Detroit Parcels (Current):**
+  [Dataset page](https://data.detroitmi.gov/datasets/3c784c118e5c4083b37038e9b38573df/about).
+  The analysed export contains 19,085 records with ZIP Code = 48228.
+
+- **SEMCOG Building Footprints, 2024:**
+  [Dataset overview](https://gis.semcog.org/portal/home/item.html?id=c9bd1139cb15497084c328315a2c0c84).
+  Records were selected using ZIPCODE = 48228 and no recorded
+  demolition date. The housing-composition analysis includes
+  18,649 records with positive housing-unit counts, containing
+  22,395 recorded dwelling units.
+
+  SEMCOG's Single-Family Housing category includes some duplexes
+and is not equivalent to ResStock's Single-Family Detached category.
+No recorded demolition date does not independently establish
+present-day building existence.
+
+- **Detroit ResStock model list:**
+  Team-provided `detroit_all_resstock_models.csv`, containing
+  1,501 unique models labeled MI, Detroit. Percentages describe
+  model records, not measured local dwelling counts.
