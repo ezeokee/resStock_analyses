@@ -1,4 +1,6 @@
 # resStock_analyses
+
+## Residential Appliance Electricity Consumption
 This analysis examines electricity consumption across household appliances in five residential building types in Michigan using publicly available ResStock data.
 
 Libraries:
