@@ -1,4 +1,6 @@
 # resStock_analyses
+
+## Average Residential Electricity Consumption
 This analysis examines patterns in electricity consumption for single-family detached homes in Michigan using publicly available ResStock data.
 
 Libraries:
