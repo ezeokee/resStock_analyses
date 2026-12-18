@@ -1,6 +1,11 @@
 # resStock_analyses
 This analysis examines electricity consumption across household appliances in five residential building types in Michigan using publicly available ResStock data.
 
+## Key Findings:
+- Refrigerators and televisions consume the most electricity across all five residential building types.
+- Washers consistently consume the least electricity.
+- Single-family detached homes have the highest total appliance electricity consumption.
+
 Libraries:
 - Pandas is used to extract and calculate total electricity consumption (kWh) for six household appliances: dishwashers, clothes washers, clothes dryers, refrigerators, televisions, and ranges/ovens.
 - Matplotlib is used to generate bar charts comparing appliance electricity consumption within each residential building type.
@@ -16,8 +21,3 @@ Data Source:
 <img width="640" height="480" alt="mobile homes (1)" src="https://github.com/user-attachments/assets/97d25155-a733-42ff-ad33-cfd61840de29" />
 
 
-
-Key Findings:
-- Refrigerators and televisions consume the most electricity across all five residential building types.
-- Washers consistently consume the least electricity.
-- Single-family detached homes have the highest total appliance electricity consumption.
